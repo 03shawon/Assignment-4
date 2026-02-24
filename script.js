@@ -93,7 +93,7 @@ function renderJobs(data) {
       <div class="bg-white rounded-xl shadow p-16 text-center">
         <div class="text-blue-400 text-5xl mb-4">📄</div>
         <h2 class="text-xl font-semibold text-gray-700">No jobs available</h2>
-        <p class="text-gray-400 text-sm mt-2">Check back soon for new job opportunities</p>
+        <p class="text-gray-500 text-sm mt-2">Check back soon for new job opportunities</p>
       </div>
     `;
     updateStats();
