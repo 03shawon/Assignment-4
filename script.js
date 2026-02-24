@@ -3,7 +3,7 @@ const jobs = [
     id: 1,
     company: "Mobile First Corp",
     position: "React Native Developer",
-    location: "Remote",
+    location: "Calilfornia, USA",
     type: "Full-Time",
     salary: "$130k - $175k",
     status: "NOT APPLIED",
