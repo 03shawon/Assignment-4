@@ -116,8 +116,8 @@ function renderJobs(data) {
       <span class="px-3 py-1 text-xs rounded-full ${badgeColor}">${job.status}</span>
       <p class="text-gray-600 text-sm mt-3 mb-4">${job.desc}</p>
       <div class="space-x-2">
-        <button onclick="updateStatus(${job.id}, 'INTERVIEW')" class="border border-green-600 text-green-600 px-3 py-1 rounded-md hover:bg-green-50">Interview</button>
-        <button onclick="updateStatus(${job.id}, 'REJECTED')" class="border border-red-600 text-red-600 px-3 py-1 rounded-md hover:bg-red-50">Rejected</button>
+        <button onclick="updateStatus(${job.id}, 'INTERVIEW')" class="border border-green-600 text-green-500 px-3 py-1 rounded-md hover:bg-green-50">Interview</button>
+        <button onclick="updateStatus(${job.id}, 'REJECTED')" class="border border-red-600 text-red-500 px-3 py-1 rounded-md hover:bg-red-50">Rejected</button>
       </div>
     `;
     jobList.appendChild(card);
