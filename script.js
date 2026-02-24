@@ -16,7 +16,7 @@ const jobs = [
     location: "New York, USA",
     type: "Full-Time",
     salary: "$140k - $180k",
-    status: "NOT APPLIEDding",
+    status: "NOT APPLIED",
     desc: "Develop scalable APIs and microservices using Node.js and AWS."
   },
   {
